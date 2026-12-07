@@ -4,3 +4,9 @@ export interface ISignupPayload {
   password: string;
   role?: "attendee" | "organizer";
 }
+
+
+export interface ILoginPayload {
+  email: string;
+  password: string;
+}

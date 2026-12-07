@@ -19,6 +19,25 @@ const createAuthUser = async (
   }
 };
 
+const loginAuthUser = async (
+  req: Request,
+  res: Response,
+  next: NextFunction,
+) => {
+    try {
+    const result = await authService.loginAuthUserIntoDB(req.body);
+
+    res.status(200).json({
+      success: true,
+      message: "Login successful",
+      data: result
+    });
+  } catch (error: any) {
+    next(error);
+  }
+};
+
 export const authController = {
   createAuthUser,
+  loginAuthUser,
 };
