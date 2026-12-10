@@ -8,4 +8,5 @@ export interface ICreateEventPayload {
   price: number;
 }
 
+
 export type IUpdateEventPayload = Partial<ICreateEventPayload>

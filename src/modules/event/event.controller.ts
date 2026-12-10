@@ -7,6 +7,7 @@ const createEvent = async (req: Request, res: Response, next: NextFunction) => {
     if (!req.user?.id) {
       throw new AppError(401, "Unauthorized access");
     }
+
     const result = await eventService.createEventIntoDB(req.body, req.user?.id);
     res.status(201).json({
       success: true,
