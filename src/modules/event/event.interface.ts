@@ -7,3 +7,5 @@ export interface ICreateEventPayload {
   total_seats: number;
   price: number;
 }
+
+export type IUpdateEventPayload = Partial<ICreateEventPayload>
