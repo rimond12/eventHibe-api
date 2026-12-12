@@ -27,17 +27,6 @@ app.get("/", (req: Request, res: Response) => {
 });
 
 
-app.get("/test",auth("attendee", "organizer"), (req: Request, res: Response) => {
-  // res.send("This is root route!");
-  res.status(200).json({
-    success: true,
-    message: "This is auth middleware test route",
-  });
-});
-
-
-
-
 app.use("/api/v1/auth", authRoute)
 
 app.use("/api/v1/events", eventRoute)

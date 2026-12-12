@@ -6,7 +6,7 @@ Backend REST API for an event and ticket booking platform. Organizers create and
 
 - **Live API:** `https://eventhive-api-ivory.vercel.app/`
 - **GitHub Repository:** `https://github.com/rimond12/eventHibe-api`
-- **Interview Video:** `<YOUR_VIDEO_LINK>`
+- **Interview Video:** `https://drive.google.com/drive/folders/1V_UXpbcQEFcYh4U3qWWcfd8wYMRahhy5?usp=sharing`
 
 ## Features
 
